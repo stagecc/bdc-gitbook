@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: BDC Docs
+  structure:
+    - type: space
+      key: space-1
+      title: "[DRAFT] Website Redesign Docs"
+      path: copy-of-bdc-documentation
+      default: true
+      content:
+        directory: ./copy-of-bdc-documentation
