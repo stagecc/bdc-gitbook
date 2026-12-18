@@ -1,11 +1,11 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: BDC Docs
+  title: BDC Documentation
   structure:
     - type: space
       key: space-1
-      title: "[DRAFT] Website Redesign Docs"
-      path: copy-of-bdc-documentation
+      title: BDC Documentation
+      path: biodata-catalyst-documentation
       default: true
       content:
-        directory: ./copy-of-bdc-documentation
+        directory: /
