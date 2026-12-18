@@ -70,6 +70,6 @@ For more detailed information, please refer to the [Prepare for Analysis section
 
 <summary>How can I analyze my results in an analysis platform in BioData Catalyst?</summary>
 
-There are a few ways to bring the selected participant-level data from BDC-PIC-SURE into one of the BDC analysis platforms, BDC-Seven Bridges or BDC-Terra. To learn more about this, please refer to the [Analysis in the BioData Catalyst Ecosystem page](prepare-for-data-analysis-using-the-pic-sure-api/analysis-in-the-bdc-ecosystem/).
+There are a few ways to bring the selected participant-level data from BDC-PIC-SURE into one of the BDC analysis platforms, BDC-Seven Bridges or BDC-Terra. To learn more about this, please refer to the [Analysis in the BioData Catalyst Ecosystem page](programmatic-access-with-the-pic-sure-api/analysis-in-the-bdc-ecosystem/).
 
 </details>

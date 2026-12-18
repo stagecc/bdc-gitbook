@@ -53,8 +53,8 @@ The options for data export are as follows:
 
 <figure><img src="../../../.gitbook/assets/Gen3_Explorer_Export.png" alt="Exporer Data Export Options"><figcaption></figcaption></figure>
 
-* `Export All to Terra` :  Initiate a [Portable Format for Bioinformatics (PFB)](pfb-files.md#what-is-a-portable-format-for-bioinformatics-pfb) export of all clinical data and file GUIDs for the selected cohort to [BioData Catalyst powered by Terra](https://terra.biodatacatalyst.nhlbi.nih.gov/).
-* `Export All to Seven Bridges`: Initiate a [Portable Format for Bioinformatics (PFB)](pfb-files.md#what-is-a-portable-format-for-bioinformatics-pfb) export of all clinical data and file GUIDs for the selected cohort to [BioData Catalyst powered by Seven Bridges.](https://platform.sb.biodatacatalyst.nhlbi.nih.gov/)
+* `Export All to Terra` :  Initiate a [Portable Format for Bioinformatics (PFB)](pfb-files.md#what-is-a-portable-format-for-bioinformatics-pfb) export of all clinical data and file GUIDs for the selected cohort to [BioData Catalyst powered by Terra](https://terra.biodatacatalyst.nhlbi.nih.gov/). At this time the max number of subjects that can be exported to Terra is 120,000.
+* `Export All to Seven Bridges`: Initiate a [Portable Format for Bioinformatics (PFB)](pfb-files.md#what-is-a-portable-format-for-bioinformatics-pfb) export of all clinical data and file GUIDs for the selected cohort to [BioData Catalyst powered by Seven Bridges. ](https://platform.sb.biodatacatalyst.nhlbi.nih.gov/)
 * `Export to PFB` : Initiate a [PFB](./) export of all clinical data and file GUIDs for the selected cohort to your local storage.
 
 > **NOTE**: PFB export times can take up to 60 minutes, but often will complete in less than 10 minutes.&#x20;

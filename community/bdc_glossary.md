@@ -4,9 +4,8 @@ description: Glossary of terms used in the context of the BDC Consortium and pla
 
 # BDC Glossary
 
-*   **Agile Development**
-
-    Agile software development is an approach to software development under which requirements and solutions evolve through the collaborative effort of self-organizing and cross-functional teams and their customer(s)/end user(s).
+* **Agile Development**\
+  Agile software development is an approach to software development under which requirements and solutions evolve through the collaborative effort of self-organizing and cross-functional teams and their customer(s)/end user(s).
 *   **Alpha Users**
 
     A small group of users who are more willing to tolerate working in a system that isn’t as fully developed, providing detailed feedback & maybe some back & forth discussions

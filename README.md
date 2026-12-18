@@ -26,7 +26,7 @@ By increasing access to the NHLBI’s datasets and innovative data analysis capa
 
 **Who is developing BDC?**
 
-The ecosystem is funded by the National Heart, Lung, and Blood Institute (NHLBI). Researchers and other professionals receive funding from the NHLBI to work on the development of the ecosystem, together often referred to as “The BDC Consortium” . You can refer to [a list of partners and platforms powering the ecosystem](https://biodatacatalyst.nhlbi.nih.gov/about/overview/) on the Overview page of the BDC website and a [list of the principal investigators](/broken/pages/-M5S9tHtNc7SdMprltlf) is available in our documentation.
+The ecosystem is funded by the National Heart, Lung, and Blood Institute (NHLBI). Researchers and other professionals receive funding from the NHLBI to work on the development of the ecosystem, together often referred to as “The BDC Consortium” . You can refer to [a list of partners and platforms powering the ecosystem](https://biodatacatalyst.nhlbi.nih.gov/about/overview/) on the Overview page of the BDC website and a [list of the principal investigators](community/who-we-are.md) is available in our documentation.
 
 **Find out the meanings of our terms and acronyms.**
 

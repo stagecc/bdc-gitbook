@@ -41,13 +41,9 @@ You do not need to check your data access on _BDC-PIC-SURE._ Instead, refer to t
 
 You do not need to check your data access on _BDC-Terra_. But before submitting a help desk ticket, ensure that you’ve done the following steps:
 
-Go to your Profile page in [BioData Catalyst powered by Terra](https://terra.biodatacatalyst.nhlbi.nih.gov/) and link your NHLBI BioData Catalyst Framework Services ID in the External IDs section.
+Establish a link in [BioData Catalyst powered by Terra](https://terra.biodatacatalyst.nhlbi.nih.gov/) to your eRA Commons/NIH Account and the University of Chicago DCP Framework. To link eRA Commons, NIH, and DCP Framework Services, go to your Profile page in _BDC-Terra_ and log in with your NIH credentials.&#x20;
 
-
-
-![](<../../.gitbook/assets/image (58).png>)
-
-
+![Screenshot of NIH account credentials](https://lh6.googleusercontent.com/AN-rH1XRtza9wbIAqr6-zRX-7TkIqwk6iEk57GypeWQQFVsAOAFwzNjdhqgSnKc2_v1U5bZPl4lWT6MYVFuzQUuHXivqxiIoqj2XoMyRxHjlYjSBIyEF1BdiEMcyKlLgWX_giFrS)
 
 If your access still has issues using particular files or datasets in analyses on _BDC-Terra_, submit a request to our [help desk](https://biodatacatalyst.nhlbi.nih.gov/contact).
 
